@@ -2,13 +2,12 @@
 
 An exploratory data science and statistical modeling pipeline investigating how lifestyle choices—ranging from weekly study hours to sleep and attendance patterns—influence undergraduate GPA outcomes.
 
-## 📖 The Story Behind the Project
+## 📖 The Project Motivation
 
-This project started during a late-night study session mid-semester. Looking around the university campus library, I noticed a stark contrast in student approaches: some peers pulled consecutive all-nighters fueled by caffeine, others relied strictly on structured study groups, and a few seemed to balance high GPAs effortlessly alongside sports and active social lives. 
+This project was made in my first year of college. 
+As a student learning Python & Statistics, I wanted to move past arbitrary intuition and let the data speak. I compiled and enhanced an academic behavior dataset to mathematically test the conventional wisdom surrounding academic success. Is sleep truly sacrificed for high marks? Does raw study duration trump attendance? 
 
-As a student developer learning Python, I wanted to move past arbitrary intuition and let the data speak. I compiled and enhanced an academic behavior dataset to mathematically test the conventional wisdom surrounding academic success. Is sleep truly sacrificed for high marks? Does raw study duration trump attendance? 
-
-What started as a simple curiosity became my sandbox for mastering statistical moments, testing the Central Limit Theorem through empirical simulation, and building predictive models.
+What started as a simple curiosity became my sandbox for statistical moments, testing the Theorems through simulation, and building predictive models.
 
 ## 🚀 Key Features & Statistical Methods
 
